@@ -41,4 +41,4 @@ In this layer, Java has been used. Callable statements have been used to provide
 ## 6. Database Layer
 In the database layer, MySQL has been used. Stored procedures have been used to optimise database queries and workflows. Apart from this, triggers, views and events have also been used.
 
-The Entity-Relationship diagram can be viewed [here](https://github.com/TheForeverLost/techyons-code-fury/issues/22)
+The Database structure can be viewed [here](https://github.com/TheForeverLost/techyons-code-fury/issues/22)
