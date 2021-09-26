@@ -4,10 +4,10 @@ _The system automates the procedure of booking a meeting room in a company. Empl
 The Automated Meeting Room Booking System is a 6 layered application consisting of View, Controller, Service, Validation, Data access and Database layers.
 
 According to the functionalities, each of these layers have been further split into
-- User functionalities
-- Meeting room functionalities
-- Meeting functionalities
-- Feedback functionalities
+- User functionalities [(Click here to know more)](https://github.com/TheForeverLost/techyons-code-fury/issues/17)
+- Meeting room functionalities [(Click here to know more)](https://github.com/TheForeverLost/techyons-code-fury/issues/15)
+- Meeting functionalities [(Click here to know more)](https://github.com/TheForeverLost/techyons-code-fury/issues/26)
+- Feedback functionalities [(Click here to know more)](https://github.com/TheForeverLost/techyons-code-fury/issues/28)
 
 
 ## 1. View Layer
@@ -41,3 +41,4 @@ In this layer, Java has been used. Callable statements have been used to provide
 ## 6. Database Layer
 In the database layer, MySQL has been used. Stored procedures have been used to optimise database queries and workflows. Apart from this, triggers, views and events have also been used.
 
+The Entity-Relationship diagram can be viewed [here](https://github.com/TheForeverLost/techyons-code-fury/issues/22)
