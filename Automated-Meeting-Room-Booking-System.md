@@ -1,4 +1,3 @@
-# Automated Meeting Room Booking System
 
 _The system automates the procedure of booking a meeting room in a company. Employees can import the users, search for the meeting rooms and book the meeting room based on their requirements._
 
